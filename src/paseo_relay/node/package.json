@@ -1,0 +1,11 @@
+{
+  "name": "paseo-relay-snapshot",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Read-only snapshot of a Paseo daemon over its end-to-end-encrypted relay",
+  "dependencies": {
+    "@getpaseo/client": "0.20.3",
+    "@getpaseo/protocol": "0.20.3"
+  }
+}

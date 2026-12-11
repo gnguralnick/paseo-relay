@@ -1,0 +1,35 @@
+[project]
+name = "paseo-relay"
+version = "0.1.0"
+description = "Live, read-only snapshot of the laptop's Paseo daemon over its end-to-end-encrypted relay, cached and shared by pr-review and work-dashboard."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+paseo-relay = "paseo_relay.__main__:run"
+
+[tool.uv.build-backend]
+# The node client is installed at run time by _ensure_node_modules; never package a local copy.
+source-exclude = ["node_modules"]
+wheel-exclude = ["node_modules", "*_test.py"]
+
+[build-system]
+requires = ["uv_build>=0.10,<1"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "imbue-common[testing]",
+    # Used by test_no_type_errors in the ratchets, pinned to the version the shell and chat use.
+    "ty==0.0.85",
+]
+
+# Makes this directory ty's project; without a [tool.ty] table ty keeps searching upward.
+[tool.ty]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+
+[tool.uv.sources]
+imbue-common = { git = "https://github.com/imbue-ai/mngr", rev = "d55447b9f21bd1ceedd297843d95f66f0896ce2b", subdirectory = "libs/imbue_common" }

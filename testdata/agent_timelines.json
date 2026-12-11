@@ -1,0 +1,1175 @@
+{
+ "_note": "Recorded Paseo timelines (fetchAgentTimeline, tail, projected), trimmed to their last entries with every text replaced: asking (turn ids, its last entry an AskUserQuestion, in its review passes), finished (turn ids, a finished turn after a user message), old_session (no turn ids), no_reply (no assistant message yet).",
+ "asking": {
+  "agentId": "agent-asking",
+  "agent": {
+   "id": "agent-asking",
+   "status": "running"
+  },
+  "direction": "tail",
+  "projection": "projected",
+  "hasOlder": true,
+  "entries": [
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "asking reasoning 0. ",
+     "messageId": "msg_asking_0"
+    },
+    "timestamp": "2026-10-06T21:42:00.038Z",
+    "seqStart": 4271,
+    "seqEnd": 4272,
+    "collapsed": [
+     "reasoning_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_1",
+     "name": "Agent",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-06T21:53:27.128Z",
+    "seqStart": 4273,
+    "seqEnd": 4464,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "asking reasoning 2. ",
+     "messageId": "msg_asking_2"
+    },
+    "timestamp": "2026-10-06T21:53:36.444Z",
+    "seqStart": 4465,
+    "seqEnd": 4466,
+    "collapsed": [
+     "reasoning_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_3",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T21:53:36.653Z",
+    "seqStart": 4467,
+    "seqEnd": 4468,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "asking reasoning 4. ",
+     "messageId": "msg_asking_4"
+    },
+    "timestamp": "2026-10-06T21:53:41.423Z",
+    "seqStart": 4469,
+    "seqEnd": 4470,
+    "collapsed": [
+     "reasoning_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_5",
+     "name": "Agent",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-06T22:03:20.848Z",
+    "seqStart": 4471,
+    "seqEnd": 4653,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "asking reasoning 6. ",
+     "messageId": "msg_asking_6"
+    },
+    "timestamp": "2026-10-06T22:03:28.804Z",
+    "seqStart": 4654,
+    "seqEnd": 4655,
+    "collapsed": [
+     "reasoning_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_7",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T22:03:29.009Z",
+    "seqStart": 4656,
+    "seqEnd": 4657,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "asking reasoning 8. ",
+     "messageId": "msg_asking_8"
+    },
+    "timestamp": "2026-10-06T22:03:31.972Z",
+    "seqStart": 4658,
+    "seqEnd": 4659,
+    "collapsed": [
+     "reasoning_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_9",
+     "name": "Agent",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-06T22:11:08.605Z",
+    "seqStart": 4660,
+    "seqEnd": 4789,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "asking reasoning 10. ",
+     "messageId": "msg_asking_10"
+    },
+    "timestamp": "2026-10-06T22:11:12.886Z",
+    "seqStart": 4790,
+    "seqEnd": 4791,
+    "collapsed": [
+     "reasoning_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_11",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T22:11:13.139Z",
+    "seqStart": 4792,
+    "seqEnd": 4793,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "asking reasoning 12. ",
+     "messageId": "msg_asking_12"
+    },
+    "timestamp": "2026-10-06T22:11:16.163Z",
+    "seqStart": 4794,
+    "seqEnd": 4795,
+    "collapsed": [
+     "reasoning_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_13",
+     "name": "Agent",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-06T22:17:43.391Z",
+    "seqStart": 4796,
+    "seqEnd": 4910,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "asking assistant message 14. ",
+     "messageId": "msg_asking_14"
+    },
+    "timestamp": "2026-10-06T22:17:49.868Z",
+    "seqStart": 4911,
+    "seqEnd": 4912,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_15",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T22:17:52.301Z",
+    "seqStart": 4913,
+    "seqEnd": 4916,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_16",
+     "name": "Bash",
+     "status": "failed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T22:17:57.284Z",
+    "seqStart": 4917,
+    "seqEnd": 4920,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_17",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T22:18:02.179Z",
+    "seqStart": 4921,
+    "seqEnd": 4924,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "asking assistant message 18. ",
+     "messageId": "msg_asking_18"
+    },
+    "timestamp": "2026-10-06T22:18:15.342Z",
+    "seqStart": 4925,
+    "seqEnd": 4939,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-8"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_asking_19",
+     "name": "AskUserQuestion",
+     "status": "running",
+     "detail": {
+      "type": "unknown",
+      "input": {
+       "questions": [
+        {
+         "question": "Keep all 14 autofix commits, or revert some?",
+         "header": "Autofix",
+         "multiSelect": false,
+         "options": [
+          {
+           "label": "Keep all"
+          },
+          {
+           "label": "Revert some"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "timestamp": "2026-10-06T22:18:17.200Z",
+    "seqStart": 4940,
+    "seqEnd": 4942,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-8"
+   }
+  ],
+  "error": null
+ },
+ "finished": {
+  "agentId": "agent-finished",
+  "agent": {
+   "id": "agent-finished",
+   "status": "idle"
+  },
+  "direction": "tail",
+  "projection": "projected",
+  "hasOlder": true,
+  "entries": [
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_finished_0",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T17:32:34.836Z",
+    "seqStart": 1190,
+    "seqEnd": 1193,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 1. ",
+     "messageId": "msg_finished_1"
+    },
+    "timestamp": "2026-10-06T17:32:37.210Z",
+    "seqStart": 1194,
+    "seqEnd": 1195,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_finished_2",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T17:32:43.071Z",
+    "seqStart": 1196,
+    "seqEnd": 1199,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 3. ",
+     "messageId": "msg_finished_3"
+    },
+    "timestamp": "2026-10-06T17:32:49.763Z",
+    "seqStart": 1200,
+    "seqEnd": 1201,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 4. ",
+     "messageId": "msg_finished_4"
+    },
+    "timestamp": "2026-10-06T17:32:56.777Z",
+    "seqStart": 1202,
+    "seqEnd": 1208,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_finished_5",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-06T17:32:58.309Z",
+    "seqStart": 1209,
+    "seqEnd": 1212,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 6. ",
+     "messageId": "msg_finished_6"
+    },
+    "timestamp": "2026-10-06T17:33:03.089Z",
+    "seqStart": 1213,
+    "seqEnd": 1214,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 7. ",
+     "messageId": "msg_finished_7"
+    },
+    "timestamp": "2026-10-06T17:33:09.151Z",
+    "seqStart": 1215,
+    "seqEnd": 1221,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 8. ",
+     "messageId": "msg_finished_8"
+    },
+    "timestamp": "2026-10-06T17:33:20.257Z",
+    "seqStart": 1222,
+    "seqEnd": 1234,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-3"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "user_message",
+     "text": "finished user message 9. ",
+     "messageId": "msg_finished_9"
+    },
+    "timestamp": "2026-10-06T17:37:06.155Z",
+    "seqStart": 1235,
+    "seqEnd": 1235,
+    "collapsed": [],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 10. ",
+     "messageId": "msg_finished_10"
+    },
+    "timestamp": "2026-10-06T17:37:09.552Z",
+    "seqStart": 1236,
+    "seqEnd": 1240,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_finished_11",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T17:37:11.860Z",
+    "seqStart": 1241,
+    "seqEnd": 1244,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_finished_12",
+     "name": "Agent",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-06T17:37:46.774Z",
+    "seqStart": 1245,
+    "seqEnd": 1256,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 13. ",
+     "messageId": "msg_finished_13"
+    },
+    "timestamp": "2026-10-06T17:37:48.620Z",
+    "seqStart": 1257,
+    "seqEnd": 1258,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_finished_14",
+     "name": "Agent",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-06T17:40:10.761Z",
+    "seqStart": 1259,
+    "seqEnd": 1312,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 15. ",
+     "messageId": "msg_finished_15"
+    },
+    "timestamp": "2026-10-06T17:40:12.612Z",
+    "seqStart": 1313,
+    "seqEnd": 1314,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_finished_16",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T17:40:15.413Z",
+    "seqStart": 1315,
+    "seqEnd": 1318,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 17. ",
+     "messageId": "msg_finished_17"
+    },
+    "timestamp": "2026-10-06T17:40:17.271Z",
+    "seqStart": 1319,
+    "seqEnd": 1320,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_finished_18",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T17:40:21.026Z",
+    "seqStart": 1321,
+    "seqEnd": 1324,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-4"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "finished assistant message 19. ",
+     "messageId": "msg_finished_19"
+    },
+    "timestamp": "2026-10-06T17:40:28.006Z",
+    "seqStart": 1325,
+    "seqEnd": 1326,
+    "collapsed": [
+     "assistant_merge"
+    ],
+    "turnId": "foreground-turn-4"
+   }
+  ],
+  "error": null
+ },
+ "old_session": {
+  "agentId": "agent-old_session",
+  "agent": {
+   "id": "agent-old_session",
+   "status": "idle"
+  },
+  "direction": "tail",
+  "projection": "projected",
+  "hasOlder": true,
+  "entries": [
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_0",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-01T17:00:25.511Z",
+    "seqStart": 319,
+    "seqEnd": 320,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "old_session reasoning 1. ",
+     "messageId": "msg_old_session_1"
+    },
+    "timestamp": "2026-10-01T17:00:32.533Z",
+    "seqStart": 321,
+    "seqEnd": 321,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_2",
+     "name": "Agent",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-01T17:01:37.245Z",
+    "seqStart": 322,
+    "seqEnd": 323,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "reasoning",
+     "text": "old_session reasoning 3. ",
+     "messageId": "msg_old_session_3"
+    },
+    "timestamp": "2026-10-01T17:01:40.430Z",
+    "seqStart": 324,
+    "seqEnd": 324,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_4",
+     "name": "Agent",
+     "status": "completed",
+     "detail": {
+      "type": "sub_agent",
+      "subAgentType": "imbue-code-guardian:verify-and-fix",
+      "description": "Verify and fix the branch"
+     }
+    },
+    "timestamp": "2026-10-01T17:10:35.915Z",
+    "seqStart": 325,
+    "seqEnd": 326,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_5",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-01T17:10:41.239Z",
+    "seqStart": 327,
+    "seqEnd": 328,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "old_session assistant message 6. ",
+     "messageId": "msg_old_session_6"
+    },
+    "timestamp": "2026-10-01T17:10:48.489Z",
+    "seqStart": 329,
+    "seqEnd": 329,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "old_session assistant message 7. ",
+     "messageId": "msg_old_session_7"
+    },
+    "timestamp": "2026-10-01T17:21:01.372Z",
+    "seqStart": 330,
+    "seqEnd": 330,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "user_message",
+     "text": "old_session user message. ",
+     "messageId": "msg_user"
+    },
+    "timestamp": "2026-10-01T17:21:04.596Z",
+    "seqStart": 331,
+    "seqEnd": 332,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_9",
+     "name": "Bash",
+     "status": "failed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-01T17:21:10.288Z",
+    "seqStart": 333,
+    "seqEnd": 334,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "old_session assistant message 10. ",
+     "messageId": "msg_old_session_10"
+    },
+    "timestamp": "2026-10-01T17:21:12.901Z",
+    "seqStart": 335,
+    "seqEnd": 335,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_11",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-01T17:21:14.777Z",
+    "seqStart": 336,
+    "seqEnd": 337,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_12",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-01T17:21:19.504Z",
+    "seqStart": 338,
+    "seqEnd": 339,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "old_session assistant message 13. ",
+     "messageId": "msg_old_session_13"
+    },
+    "timestamp": "2026-10-01T17:21:22.340Z",
+    "seqStart": 340,
+    "seqEnd": 340,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_14",
+     "name": "task_notification",
+     "status": "completed",
+     "detail": {
+      "type": "plain_text"
+     }
+    },
+    "timestamp": "2026-10-01T17:26:56.490Z",
+    "seqStart": 341,
+    "seqEnd": 341,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_15",
+     "name": "task_notification",
+     "status": "completed",
+     "detail": {
+      "type": "plain_text"
+     }
+    },
+    "timestamp": "2026-10-01T17:26:56.570Z",
+    "seqStart": 342,
+    "seqEnd": 342,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_16",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-01T17:27:00.074Z",
+    "seqStart": 343,
+    "seqEnd": 344,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "old_session assistant message 17. ",
+     "messageId": "msg_old_session_17"
+    },
+    "timestamp": "2026-10-01T17:27:02.165Z",
+    "seqStart": 345,
+    "seqEnd": 345,
+    "collapsed": []
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_old_session_18",
+     "name": "Bash",
+     "status": "completed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-01T17:27:05.319Z",
+    "seqStart": 346,
+    "seqEnd": 347,
+    "collapsed": [
+     "tool_lifecycle"
+    ]
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "assistant_message",
+     "text": "old_session assistant message 19. ",
+     "messageId": "msg_old_session_19"
+    },
+    "timestamp": "2026-10-01T17:27:07.487Z",
+    "seqStart": 348,
+    "seqEnd": 348,
+    "collapsed": []
+   }
+  ],
+  "error": null
+ },
+ "no_reply": {
+  "agentId": "agent-no_reply",
+  "agent": {
+   "id": "agent-no_reply",
+   "status": "idle"
+  },
+  "direction": "tail",
+  "projection": "projected",
+  "hasOlder": false,
+  "entries": [
+   {
+    "provider": "claude",
+    "item": {
+     "type": "user_message",
+     "text": "no_reply user message 0. ",
+     "messageId": "msg_no_reply_0"
+    },
+    "timestamp": "2026-10-06T01:11:08.006Z",
+    "seqStart": 1,
+    "seqEnd": 1,
+    "collapsed": [],
+    "turnId": "foreground-turn-1"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_no_reply_1",
+     "name": "Bash",
+     "status": "failed",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T01:11:11.797Z",
+    "seqStart": 2,
+    "seqEnd": 5,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-1"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_no_reply_2",
+     "name": "Bash",
+     "status": "canceled",
+     "detail": {
+      "type": "shell",
+      "command": "git status",
+      "output": "clean"
+     }
+    },
+    "timestamp": "2026-10-06T01:11:17.860Z",
+    "seqStart": 6,
+    "seqEnd": 9,
+    "collapsed": [
+     "tool_lifecycle"
+    ],
+    "turnId": "foreground-turn-1"
+   },
+   {
+    "provider": "claude",
+    "item": {
+     "type": "tool_call",
+     "callId": "toolu_no_reply_3",
+     "name": "tool",
+     "status": "failed",
+     "detail": {
+      "type": "unknown"
+     }
+    },
+    "timestamp": "2026-10-06T01:11:17.888Z",
+    "seqStart": 10,
+    "seqEnd": 10,
+    "collapsed": []
+   }
+  ],
+  "error": null
+ }
+}
